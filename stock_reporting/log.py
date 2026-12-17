@@ -1,5 +1,5 @@
 
-import logging
+import logging #logging configuration for inventory audit operations
 
 logging.basicConfig(
     level=logging.INFO,
