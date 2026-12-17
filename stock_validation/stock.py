@@ -1,4 +1,5 @@
 class Stock:
+   """Stores stock details and calculates inventory differences."""
    def __init__(self, name, starting, physical, daily_use):
        self.name = name
        self.starting = starting
