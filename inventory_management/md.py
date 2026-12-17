@@ -3,6 +3,7 @@ import logging
 
 
 class BaseAudit:
+    """Provides common inventory audit operations."""
     def __init__(self):
         self.processed_ids = []
         self.transaction_numbers = []
