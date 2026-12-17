@@ -3,7 +3,7 @@ from stock_reporting import log
 
 from stock_validation.check import InventoryAudit
 
-def main_function():
+def main_function():             #inventory management module
 
     audit = InventoryAudit("inventory_management/items.csv")
 
