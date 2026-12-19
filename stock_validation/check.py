@@ -1,4 +1,4 @@
-
+import os
 import csv
 import logging
 
@@ -14,10 +14,22 @@ class InventoryAudit(BaseAudit):
     def load_items(self, filename):
         items = {}
 
-        try:
-            with open(filename, newline="", encoding="utf-8") as file:
+        
 
-                for row_num, row in enumerate(csv.DictReader(file), start=2):
+    def load_items(self, filename):
+        items = {}
+
+        try:
+            with open(
+                filename,
+                "r",
+                newline="",
+                encoding="utf-8"
+            ) as file:
+
+                for row_num, row in enumerate(
+                    csv.DictReader(file), start=2
+                ):
 
                     try:
                         code = row["code"].strip()
@@ -39,6 +51,7 @@ class InventoryAudit(BaseAudit):
             logging.error(f"Items file not found: {filename}")
 
         return items
+
 
     def process_transaction(self, row, row_num):
 
